@@ -17,7 +17,7 @@ export OPENSSL := env("OPENSSL", "shared")
 
 # Version used for local/snapshot builds. Real releases derive the version from
 # the git tag being pushed; this only affects the file names of local builds.
-VERSION := env("VERSION", "2.1.2")
+VERSION := env("VERSION", "2.1.4")
 
 # output directories for the linux packages and tarballs. The build is split by
 # libc into two goreleaser configs (.goreleaser.musl.yaml / .goreleaser.gnu.yaml)

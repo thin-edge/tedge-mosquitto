@@ -103,11 +103,11 @@ Releases are cut by pushing a git tag. Tag the mosquitto version being shipped,
 optionally with a packaging revision:
 
 ```sh
-git tag 2.1.2      # first release of mosquitto 2.1.2
-git push origin 2.1.2
+git tag 2.1.4      # first release of mosquitto 2.1.4
+git push origin 2.1.4
 
-git tag 2.1.2-2    # packaging-only rebuild of the same mosquitto version
-git push origin 2.1.2-2
+git tag 2.1.4-2    # packaging-only rebuild of the same mosquitto version
+git push origin 2.1.4-2
 ```
 
 The [`release`](.github/workflows/release.yaml) workflow then:

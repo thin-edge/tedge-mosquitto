@@ -1,6 +1,6 @@
 .{
     .name = .mosquitto,
-    .version = "2.1.2",
+    .version = "2.1.4",
     .fingerprint = 0xedaa03191382deac,
     .paths = .{
         "build.zig",
@@ -10,8 +10,8 @@
     },
     .dependencies = .{
         .mosquitto_src = .{
-            .url = "https://mosquitto.org/files/source/mosquitto-2.1.2.tar.gz",
-            .hash = "N-V-__8AALOujwBDeiGVxIdyfIjDCc9unXVCJ-c4WqmV1W0f",
+            .url = "https://mosquitto.org/files/source/mosquitto-2.1.4.tar.gz",
+            .hash = "N-V-__8AAEEwkABsJ0dh_NRlVs_hqbZ4_qBuaVJhxilxNZfN",
         },
         .cjson = .{
             .url = "https://github.com/DaveGamble/cJSON/archive/refs/tags/v1.7.18.tar.gz",
